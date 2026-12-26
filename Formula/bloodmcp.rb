@@ -3,7 +3,7 @@
 class Bloodmcp < Formula
   desc "The six official MCP reference servers in one tiny native binary"
   homepage "https://github.com/ahmed-dev25/bloodmcp"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
@@ -16,11 +16,11 @@ class Bloodmcp < Formula
   on_linux do
     on_intel do
       url "https://github.com/ahmed-dev25/bloodmcp/releases/download/v#{version}/bloodmcp-linux-x86_64.tar.gz"
-      sha256 "8a2c0d4b7ca21c846ef85e7d315dbb519c857f24d111e65704f3a5d8c621bd84"
+      sha256 "3ab63b62329a701d9a2e1ab61aeeb81f236cb904cf0be2ee211a8718e18e70c6"
     end
     on_arm do
       url "https://github.com/ahmed-dev25/bloodmcp/releases/download/v#{version}/bloodmcp-linux-arm64.tar.gz"
-      sha256 "1f2f48fe47e3be48328eae5f60386e321efacea78653de74cbe22558c44b15b9"
+      sha256 "daff6bc1922697571c951be4c6f2e1c8b26035d7d9194cf5ec2dabe3f0162431"
     end
   end
 
