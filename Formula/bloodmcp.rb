@@ -9,7 +9,7 @@ class Bloodmcp < Formula
   on_macos do
     on_arm do
       url "https://github.com/ahmed-dev25/bloodmcp/releases/download/v#{version}/bloodmcp-macos-arm64.tar.gz"
-      sha256 "REPLACE_WITH_MACOS_ARM64_SHA256"
+      sha256 "f924ef588686e5fec387c847b19c0c74c3881742d8aefe288c8015446e39a466"
     end
   end
 
